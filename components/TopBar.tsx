@@ -15,7 +15,7 @@ export default function TopBar() {
         <Link className="me" href="/">Snehangshu Roy <span>· systems + AI</span></Link>
         <span className="clock" suppressHydrationWarning>Bengaluru {time || '--:--'}</span>
         <a className="res" href={SITE.resume} target="_blank" rel="noopener">Résumé <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10" /></svg></a>
-        <Link className="avail" href="/#contact">Available for contract work</Link>
+        <Link className="avail" href="/#contact"><i aria-hidden="true" />Say hi</Link>
       </div>
     </div>
   );
