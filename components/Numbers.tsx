@@ -2,7 +2,7 @@
 import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
 
-function Odo({ value }: { value: string }) {
+export function Odo({ value }: { value: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.6 });
   let di = 0;

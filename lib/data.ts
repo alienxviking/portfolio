@@ -150,3 +150,13 @@ export const MORE = [
 ];
 
 export const WORDS = ['trading systems', 'AI tools', 'real-time backends', 'search pipelines'];
+
+// Upstream pull requests. Counts are by hand: update them as PRs merge.
+export type Oss = { name: string; org: string; repo: string; what: string; desc: string; tech: string; acc: string; merged: number; approved: number; review: number };
+export const OSS: Oss[] = [
+  { name: 'WordPress', org: 'WordPress', repo: 'gutenberg', what: 'The block editor behind WordPress', desc: 'Fixed type bugs in the Avatar, Comment Author Avatar and Unsupported blocks, follow-ups to the TypeScript migration.', tech: 'TypeScript · React', acc: 'var(--cyan)', merged: 1, approved: 1, review: 1 },
+  { name: 'Python', org: 'python', repo: 'typeshed', what: "Python's shared type stubs, used by mypy and Pyright", desc: 'Replaced a loose numeric alias with precise types across 11 third-party packages, each checked against the library source.', tech: 'Python · typing', acc: 'var(--lime)', merged: 5, approved: 0, review: 6 },
+  { name: 'XGBoost', org: 'dmlc', repo: 'xgboost', what: 'Gradient boosting library', desc: 'Added type hints to two demo suites so they pass mypy in CI.', tech: 'Python · mypy', acc: 'var(--teal)', merged: 0, approved: 1, review: 0 },
+  { name: 'Microsoft', org: 'microsoft', repo: 'PyRIT', what: 'AI red-teaming toolkit', desc: 'Made an internal helper keyword-only, part of an API-hardening refactor.', tech: 'Python', acc: 'var(--violet)', merged: 0, approved: 0, review: 1 },
+  { name: 'ML4SCI', org: 'ML4SCI', repo: 'DeepLense-AI-Scientist', what: 'Agentic ML for gravitational lensing (a GSoC org)', desc: 'Fixed the OpenAI provider ignoring the configured API key, with offline regression tests.', tech: 'Python · pydantic-ai', acc: 'var(--coral)', merged: 0, approved: 0, review: 1 },
+];

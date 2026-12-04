@@ -387,3 +387,36 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;pad
   .dscroll{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
   .feed{white-space:normal}
 }
+
+/* open source */
+.oss{padding-block:120px 60px}
+.oss-orgs{display:flex;flex-wrap:wrap;gap:4px 26px;margin:6px 0 30px;font-size:clamp(30px,5.4vw,76px);font-weight:600;letter-spacing:-.055em;line-height:1.02}
+.oss-orgs span{color:var(--faint);transition:color .35s var(--ease)}
+.oss-orgs span:hover{color:var(--oc)}
+.oss-orgs span.lit{color:var(--ink)}
+.oss-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);background:rgba(8,8,10,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);margin-bottom:0}
+.oss .rows{border-top:0}
+.oss-nums .num:first-child .v{color:var(--lime)}
+.orow{grid-template-columns:40px minmax(0,1.05fr) minmax(0,1.25fr) 150px 90px}
+.orow .on{display:flex;flex-direction:column;gap:3px;min-width:0}
+.orow h3{font-size:18px;overflow-wrap:anywhere}
+.orow h3 .org{color:var(--muted);font-weight:400}
+.orow .wh{font-family:var(--mono);font-size:11.5px;color:var(--faint);line-height:1.45}
+.orow .st{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.orow .st b{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11.5px;font-weight:400;color:var(--soft);white-space:nowrap}
+.orow .st b::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--faint)}
+.orow .st .m::before{background:var(--lime);box-shadow:0 0 8px var(--lime)}
+.orow .st .a::before{background:var(--teal)}
+.orow:hover h3 .org{color:var(--oc)}
+@media (max-width:900px){
+  .oss{padding-block:90px 40px}
+  .oss-nums .w,.oss-nums{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .oss-nums .num{padding:18px 10px}
+  .oss-nums .num .d{font-size:12px}
+  .oss-nums .num:nth-child(3){border-left:1px solid var(--line);padding-left:10px}
+  .oss-nums .num:nth-child(n+3){border-top:0}
+  .orow{grid-template-columns:28px minmax(0,1fr)}
+  .orow .on,.orow p,.orow .st{grid-column:2}
+  .orow .go{display:none}
+  .orow .st{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 14px}
+}

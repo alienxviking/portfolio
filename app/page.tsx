@@ -3,6 +3,7 @@ import Numbers from '@/components/Numbers';
 import About from '@/components/About';
 import WorkStage from '@/components/WorkStage';
 import MoreWork from '@/components/MoreWork';
+import OpenSource from '@/components/OpenSource';
 import Journey from '@/components/Journey';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
@@ -18,6 +19,7 @@ export default function Home() {
         <About />
         <WorkStage />
         <MoreWork />
+        <OpenSource />
         <Journey />
         <Contact />
       </main>
